@@ -3,9 +3,9 @@ const { Client } = require("pg");
 const client = new Client({
     host: "localhost",
     port: 5432,
-    user: "postgres", // tu usuario
-    password: "L0c4lP$SS", // tu contraseña
-    database: "nodedb", // tu base de datos
+    user: "postgres",
+    password: "L0c4lP$SS",
+    database: "nodedb",
 });
 
 client
